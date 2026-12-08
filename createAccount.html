@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="GREXLogStyle.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>Create Account</h1>
+
+        <form id="createAccountForm">
+
+            <input
+                type="text"
+                id="firstName"
+                placeholder="First Name"
+                required
+            >
+
+            <input
+                type="text"
+                id="lastName"
+                placeholder="Last Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required
+            >
+
+            <select id="role" required>
+                <option value="">Select Role</option>
+                <option value="Athlete">Athlete</option>
+                <option value="Coach">Coach</option>
+            </select>
+
+            <button type="submit">
+                Create Account
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <p class="account-link">
+            Already have an account?
+            <a href="index.html">Login</a>
+        </p>
+
+    </div>
+
+    <script src="createAccount.js"></script>
+
+</body>
+</html>
